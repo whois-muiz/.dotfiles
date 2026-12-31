@@ -1,12 +1,25 @@
 {
 
+  "languages": {
+    "Python": {
+      "format_on_save": "on",
+      "formatter": "language_server",
+      "language_servers": ["ty", "ruff"],
+      "code_actions_on_format": {"source.organizeImports.ruff": true, "source.fixAll.ruff": true}
+    }
+  },
+
+  "collaboration_panel": {
+    "button": false
+  },
+
   "cli_default_open_behavior": "new_window",
 
   "project_panel": {
     "dock": "right"
   },
 
-  "restore_on_startup": "last_workspace",
+  "restore_on_startup": null,
 
   "title_bar": {
     "show_sign_in": false
